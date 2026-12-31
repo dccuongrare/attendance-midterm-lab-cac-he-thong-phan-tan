@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# Dữ liệu tạm do lecture12.py tạo khi chạy
+hdfs_data/
+# File tạm của Word
+~$*
